@@ -1,0 +1,608 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.one {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 0%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.one:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.two {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 10%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.two:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.three {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 20%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.three:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.four {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 30%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.four:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.five {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 40%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.five:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.six {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 50%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.six:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.seven {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 60%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.seven:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.eight {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 70%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.eight:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.nine {
+    position: absolute;
+    width: 150px;
+    height: 153.5px;
+    left: 80%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.nine:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.ten {
+    position: absolute;
+    width: 130px;
+    height: 153.5px;
+    left: 90.5%;
+    top: 0%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.ten:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.one1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 0%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.one1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.two1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 10%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.two1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.three1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 20%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.three1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.four1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 30%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.four1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.five1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 40%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.five1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.six1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 50%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.six1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.seven1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 60%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.seven1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.eight1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 70%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.eight1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.nine1 {
+    position: absolute;
+    width: 150px;
+    height: 165px;
+    left: 80%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.nine1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.ten1 {
+    position: absolute;
+    width: 130px;
+    height: 165px;
+    left: 90.5%;
+    top: 23.3%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.ten1:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.one2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 0%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.one2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.two2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 10%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.two2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.three2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 20%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.three2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.four2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 30%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.four2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.five2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 40%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.five2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.six2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 50%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.six2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.seven2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 60%;
+    top: 49.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.seven2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.eight2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 70%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.eight2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.nine2 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 80%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.nine2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.ten2 {
+    position: absolute;
+    width: 130px;
+    height: 170px;
+    left: 90.5%;
+    top: 48.6%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.ten2:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.one3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 0%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.one3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.two3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 10%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.two3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.three3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 20%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.three3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.four3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 30%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.four3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.five3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 40%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.five3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.six3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 50%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.six3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.seven3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 60%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.seven3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.eight3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 70%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.eight3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.nine3 {
+    position: absolute;
+    width: 150px;
+    height: 170px;
+    left: 80%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.nine3:hover {
+    background: yellow;
+    border: red double 17px;
+}
+
+.ten3 {
+    position: absolute;
+    width: 130px;
+    height: 170px;
+    left: 90.5%;
+    top: 74.1%;
+    background: transparent;
+    border: #44ffde hidden 7.5px;
+}
+
+.ten3:hover {
+    background: yellow;
+    border: red double 17px;
+}
